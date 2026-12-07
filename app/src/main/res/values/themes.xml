@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Crafterdroid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#292d3e</item>
+        <item name="android:statusBarColor">#292d3e</item>
+        <item name="android:navigationBarColor">#292d3e</item>
+    </style>
+</resources>
